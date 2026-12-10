@@ -146,7 +146,75 @@
                 </div>
             </div>
         </section>
-        
+        <!-- Contact Section-->
+        <section class="page-section" id="contact">
+            <div class="container">
+                <!-- Contact Section Heading-->
+                <h2 class="page-section-heading text-center text-uppercase text-secondary mb-0">Contact Me</h2>
+                <!-- Icon Divider-->
+                <div class="divider-custom">
+                    <div class="divider-custom-line"></div>
+                    <div class="divider-custom-icon"><i class="fas fa-star"></i></div>
+                    <div class="divider-custom-line"></div>
+                </div>
+                <!-- Contact Section Form-->
+                <div class="row justify-content-center">
+                    <div class="col-lg-8 col-xl-7">
+                        <!-- Submissions go to Formspree: replace FORM_ID with your form's ID from formspree.io -->
+                        <form id="contactForm" action="https://formspree.io/f/FORM_ID" method="POST" novalidate>
+                            <!-- Name input-->
+                            <div class="form-floating mb-3">
+                                <input class="form-control" id="name" name="name" type="text" placeholder="Enter your name..." autocomplete="name" required aria-required="true" aria-describedby="nameFeedback" />
+                                <label for="name">Full name</label>
+                                <div class="invalid-feedback" id="nameFeedback">A name is required.</div>
+                            </div>
+                            <!-- Email address input-->
+                            <div class="form-floating mb-3">
+                                <input class="form-control" id="email" name="email" type="email" placeholder="name@example.com" autocomplete="email" required aria-required="true" aria-describedby="emailFeedback" />
+                                <label for="email">Email address</label>
+                                <div class="invalid-feedback" id="emailFeedback">An email is required.</div>
+                            </div>
+                            <!-- Phone number input (optional)-->
+                            <div class="form-floating mb-3">
+                                <input class="form-control" id="phone" name="phone" type="tel" placeholder="(123) 456-7890" autocomplete="tel" aria-describedby="phoneFeedback" />
+                                <label for="phone">Phone number (optional)</label>
+                                <div class="invalid-feedback" id="phoneFeedback">Please enter a valid phone number (at least 10 digits).</div>
+                            </div>
+                            <!-- Message input-->
+                            <div class="form-floating mb-3">
+                                <textarea class="form-control" id="message" name="message" placeholder="Enter your message here..." style="height: 10rem" required aria-required="true" aria-describedby="messageFeedback"></textarea>
+                                <label for="message">Message</label>
+                                <div class="invalid-feedback" id="messageFeedback">A message is required.</div>
+                            </div>
+                            <!-- Spam honeypot (hidden from people; bots fill it in and Formspree discards them)-->
+                            <input type="text" name="_gotcha" class="d-none" tabindex="-1" autocomplete="off" aria-hidden="true" />
+                            <!-- Submit success message-->
+                            <div class="d-none" id="submitSuccessMessage" role="status">
+                                <div class="alert alert-success text-center mb-3">
+                                    <div class="fw-bolder">Message sent!</div>
+                                    Thanks for reaching out. I'll get back to you soon.
+                                </div>
+                            </div>
+                            <!-- Submit error message-->
+                            <div class="d-none" id="submitErrorMessage" role="alert">
+                                <div class="alert alert-danger text-center mb-3">
+                                    <div class="fw-bolder">Sorry, your message could not be sent.</div>
+                                    <span id="submitErrorDetail">Please try again later, or reach me on LinkedIn.</span>
+                                </div>
+                            </div>
+                            <!-- Submit Button-->
+                            <button class="btn btn-primary btn-xl" id="submitButton" type="submit">
+                                <span class="submit-text">Send</span>
+                                <span class="submit-loading d-none">
+                                    <span class="spinner-border spinner-border-sm me-2" aria-hidden="true"></span>
+                                    Sending...
+                                </span>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
         <!-- Footer-->
         <footer class="footer text-center">
             <div class="container">
@@ -379,10 +447,5 @@
         <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
         <!-- Core theme JS-->
         <script src="js/scripts.js"></script>
-        <!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *-->
-        <!-- * *                               SB Forms JS                               * *-->
-        <!-- * * Activate your form at https://startbootstrap.com/solution/contact-forms * *-->
-        <!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *-->
-        <script src="https://cdn.startbootstrap.com/sb-forms-latest.js"></script>
     </body>
 </html>

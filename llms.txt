@@ -1,0 +1,28 @@
+# Parker Durrah Broadnax
+
+> Portfolio of Parker Durrah Broadnax, a New York-based software engineer, web developer, data scientist, rapid prototyper and STEM educator with more than 10 years of teaching experience.
+
+Parker combines full-stack software development, data science and rapid prototyping with a long background in teaching STEM, and also works as a private chef and bartender. This file summarizes the site at https://parkerbroadnax.github.io/ for AI assistants and crawlers.
+
+## Areas of work
+
+- Software engineering: freelance software engineer building full-stack applications.
+- Web development: builds websites with HTML, CSS and JavaScript for creatives and small businesses.
+- Data science: uses data to answer real-world questions, such as the effect of 9/11 fallout on surrounding flora and fauna.
+- Rapid prototyping: proficient in CAD, 3D printing, laser cutting and other CNC machines.
+- Teaching and tutoring: STEM educator and tutor for more than 10 years.
+- Private chef and bartender: New York-based food and drink enthusiast.
+
+## Projects
+
+- [Senet](https://senet-frontend.fly.dev): a playable web version of the ancient Egyptian board game, with a Go backend and a data-driven rules engine.
+- [idgraph](https://github.com/ParkerBroadnax/idgraph): a Go identity-graph segment matcher that links identifiers with a union-find graph and looks up audience segments, built on synthetic data.
+- [Biodiversity analysis](https://github.com/ParkerBroadnax/Biodiversity-analysis): a data science study of how 9/11 fallout affected surrounding flora and fauna.
+
+## Links
+
+- [Portfolio](https://parkerbroadnax.github.io/)
+- [Resume (PDF)](https://parkerbroadnax.github.io/assets/Resume_ParkerBroadnax.pdf)
+- [GitHub](https://github.com/ParkerBroadnax)
+- [LinkedIn](https://www.linkedin.com/in/parker-broadnax)
+- [Contact form](https://parkerbroadnax.github.io/#contact)

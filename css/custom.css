@@ -54,3 +54,29 @@
 .portfolio .portfolio-item .portfolio-item-caption {
     background-color: rgba(17, 127, 105, 0.9);
 }
+
+/* ------------------------------------------------------------------------
+ * Mobile layout
+ * --------------------------------------------------------------------- */
+@media (max-width: 575.98px) {
+    /* Keep the name and the Menu button on one row: the name scales with the
+     * screen width and wraps onto two lines on the narrowest phones instead
+     * of pushing the button onto its own row. */
+    #mainNav .navbar-brand {
+        flex: 1 1 0;
+        min-width: 0;
+        margin-right: 0.75rem;
+        font-size: clamp(0.95rem, 4.3vw, 1.25rem);
+        line-height: 1.25;
+        white-space: normal;
+    }
+    #mainNav .navbar-toggler {
+        flex-shrink: 0;
+    }
+
+    /* Slightly smaller hero heading so the name takes two lines, not three */
+    .masthead .masthead-heading {
+        font-size: 2.25rem;
+        line-height: 2.5rem;
+    }
+}

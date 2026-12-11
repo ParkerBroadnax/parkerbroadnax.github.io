@@ -1,0 +1,56 @@
+/*
+ * Site-specific overrides, loaded after css/styles.css (the compiled theme).
+ * Keep customisations here so the theme file can be updated or diffed cleanly.
+ */
+
+/* ------------------------------------------------------------------------
+ * Accessible primary colour
+ * The theme teal (#1abc9c) has a 2.4:1 contrast ratio with white text, below
+ * the WCAG AA minimum of 4.5:1. #117f69 is the same hue, darkened just enough
+ * to reach 4.9:1 with white (4.7:1 with the off-white button text).
+ * --------------------------------------------------------------------- */
+:root {
+    --bs-primary: #117f69;
+    --bs-primary-rgb: 17, 127, 105;
+    --bs-link-color: #117f69;
+    --bs-link-hover-color: #0e6857;
+}
+
+.btn-primary {
+    --bs-btn-bg: #117f69;
+    --bs-btn-border-color: #117f69;
+    --bs-btn-hover-bg: #0f6f5c;
+    --bs-btn-hover-border-color: #0e6857;
+    --bs-btn-active-bg: #0e6857;
+    --bs-btn-active-border-color: #0d6151;
+    --bs-btn-disabled-bg: #117f69;
+    --bs-btn-disabled-border-color: #117f69;
+}
+
+/* Desktop navbar: white text on a teal pill for the active section */
+@media (min-width: 992px) {
+    #mainNav .navbar-nav > li.nav-item > a.nav-link.active,
+    #mainNav .navbar-nav > li.nav-item > a.nav-link.active:active,
+    #mainNav .navbar-nav > li.nav-item > a.nav-link.active:focus,
+    #mainNav .navbar-nav > li.nav-item > a.nav-link.active:hover {
+        background: #117f69;
+    }
+}
+/* (On small screens the active link is teal text on the dark navbar, where the
+ * original teal already passes contrast, so it is left unchanged.) */
+
+/* ------------------------------------------------------------------------
+ * Keyboard focus for the portfolio tiles (made focusable in index.html)
+ * --------------------------------------------------------------------- */
+.portfolio .portfolio-item:focus-visible {
+    outline: 3px solid #2c3e50;
+    outline-offset: 4px;
+}
+.portfolio .portfolio-item:focus-visible .portfolio-item-caption {
+    opacity: 1;
+}
+
+/* Match the hover overlay to the accessible teal */
+.portfolio .portfolio-item .portfolio-item-caption {
+    background-color: rgba(17, 127, 105, 0.9);
+}

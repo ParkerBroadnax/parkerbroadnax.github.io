@@ -1,0 +1,82 @@
+/*
+ * Site-specific overrides, loaded after css/styles.css (the compiled theme).
+ * Keep customisations here so the theme file can be updated or diffed cleanly.
+ */
+
+/* ------------------------------------------------------------------------
+ * Accessible primary colour
+ * The theme teal (#1abc9c) has a 2.4:1 contrast ratio with white text, below
+ * the WCAG AA minimum of 4.5:1. #117f69 is the same hue, darkened just enough
+ * to reach 4.9:1 with white (4.7:1 with the off-white button text).
+ * --------------------------------------------------------------------- */
+:root {
+    --bs-primary: #117f69;
+    --bs-primary-rgb: 17, 127, 105;
+    --bs-link-color: #117f69;
+    --bs-link-hover-color: #0e6857;
+}
+
+.btn-primary {
+    --bs-btn-bg: #117f69;
+    --bs-btn-border-color: #117f69;
+    --bs-btn-hover-bg: #0f6f5c;
+    --bs-btn-hover-border-color: #0e6857;
+    --bs-btn-active-bg: #0e6857;
+    --bs-btn-active-border-color: #0d6151;
+    --bs-btn-disabled-bg: #117f69;
+    --bs-btn-disabled-border-color: #117f69;
+}
+
+/* Desktop navbar: white text on a teal pill for the active section */
+@media (min-width: 992px) {
+    #mainNav .navbar-nav > li.nav-item > a.nav-link.active,
+    #mainNav .navbar-nav > li.nav-item > a.nav-link.active:active,
+    #mainNav .navbar-nav > li.nav-item > a.nav-link.active:focus,
+    #mainNav .navbar-nav > li.nav-item > a.nav-link.active:hover {
+        background: #117f69;
+    }
+}
+/* (On small screens the active link is teal text on the dark navbar, where the
+ * original teal already passes contrast, so it is left unchanged.) */
+
+/* ------------------------------------------------------------------------
+ * Keyboard focus for the portfolio tiles (made focusable in index.html)
+ * --------------------------------------------------------------------- */
+.portfolio .portfolio-item:focus-visible {
+    outline: 3px solid #2c3e50;
+    outline-offset: 4px;
+}
+.portfolio .portfolio-item:focus-visible .portfolio-item-caption {
+    opacity: 1;
+}
+
+/* Match the hover overlay to the accessible teal */
+.portfolio .portfolio-item .portfolio-item-caption {
+    background-color: rgba(17, 127, 105, 0.9);
+}
+
+/* ------------------------------------------------------------------------
+ * Mobile layout
+ * --------------------------------------------------------------------- */
+@media (max-width: 575.98px) {
+    /* Keep the name and the Menu button on one row: the name scales with the
+     * screen width and wraps onto two lines on the narrowest phones instead
+     * of pushing the button onto its own row. */
+    #mainNav .navbar-brand {
+        flex: 1 1 0;
+        min-width: 0;
+        margin-right: 0.75rem;
+        font-size: clamp(0.95rem, 4.3vw, 1.25rem);
+        line-height: 1.25;
+        white-space: normal;
+    }
+    #mainNav .navbar-toggler {
+        flex-shrink: 0;
+    }
+
+    /* Slightly smaller hero heading so the name takes two lines, not three */
+    .masthead .masthead-heading {
+        font-size: 2.25rem;
+        line-height: 2.5rem;
+    }
+}
